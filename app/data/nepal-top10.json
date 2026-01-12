@@ -1,0 +1,257 @@
+[
+  {
+    "id": 1,
+    "title": "Top 10 Beautiful Places in Nepal",
+    "description": "Stunning natural and cultural wonders you must visit – from Himalayan panoramas to serene spiritual sites (updated for 2026 travelers)",
+    "items": [
+      { "rank": 1, "name": "Pokhara", "location": "Kaski District", "note": "Adventure capital with serene Phewa Lake reflecting snow-capped Annapurna range; enjoy boating, paragliding, World Peace Pagoda sunrise views, and vibrant lakeside nightlife" },
+      { "rank": 2, "name": "Everest Base Camp", "location": "Solukhumbu", "note": "Iconic high-altitude trekking route to 5,364m base of the world's highest peak; dramatic Khumbu glaciers, Sherpa culture, Namche Bazaar, and breathtaking Himalayan vistas – best in spring/autumn" },
+      { "rank": 3, "name": "Chitwan National Park", "location": "Chitwan", "note": "UNESCO World Heritage jungle safari destination famous for one-horned rhinos, Bengal tigers, elephants, crocodiles; thrilling jeep/elephant rides, canoeing, and Tharu cultural shows" },
+      { "rank": 4, "name": "Lumbini", "location": "Rupandehi", "note": "Sacred birthplace of Lord Buddha (UNESCO site); peaceful Maya Devi Temple, monastic zones from various countries, beautiful gardens, and reflective ponds ideal for meditation and pilgrimage" },
+      { "rank": 5, "name": "Nagarkot", "location": "Bhaktapur District", "note": "Premier Himalayan viewpoint just 32 km from Kathmandu; world-famous sunrise/sunset over Everest, Annapurna, and Langtang ranges; cozy resorts and short nature walks" },
+      { "rank": 6, "name": "Bandipur", "location": "Tanahun", "note": "Timeless Newari hilltop village frozen in history; traffic-free streets, traditional architecture, temples, caves, and sweeping valley views – perfect for a peaceful cultural escape" },
+      { "rank": 7, "name": "Boudhanath Stupa", "location": "Kathmandu", "note": "Massive spherical stupa (one of the largest in the world) and vibrant Tibetan Buddhist center; circumambulation path with prayer wheels, monasteries, thangka shops, and evening butter-lamp rituals" },
+      { "rank": 8, "name": "Ghandruk", "location": "Kaski", "note": "Traditional Gurung village in Annapurna foothills; stone houses, terraced fields, warm hospitality, and panoramic views of Annapurna South, Machhapuchhre (Fishtail), and Hiunchuli peaks" },
+      { "rank": 9, "name": "Rara Lake", "location": "Mugu", "note": "Remote high-altitude gem (2,990m) often called Nepal's most beautiful lake; crystal-clear turquoise waters, surrounded by pine forests and snow peaks; ideal for birdwatching and tranquil camping" },
+      { "rank": 10, "name": "Upper Mustang", "location": "Mustang", "note": "Mystical 'Forbidden Kingdom' with Tibetan-like barren landscapes; ancient Lo Manthang walled city, cave monasteries, colorful festivals, and dramatic desert-like scenery requiring restricted-area permit" }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Top 10 Best Colleges/Institutions in Nepal",
+    "description": "Leading educational institutions known for quality, infrastructure, and outcomes (2025–2026 perspective)",
+    "items": [
+      { "rank": 1, "name": "Kathmandu University", "location": "Dhulikhel", "note": "Autonomous top-ranked private university excelling in engineering, management, science, arts, and medical programs; strong research focus, international collaborations, and scenic campus" },
+      { "rank": 2, "name": "Tribhuvan University", "location": "Kirtipur", "note": "Nepal's oldest and largest public university with hundreds of affiliated colleges; wide range of faculties including humanities, science, law, and management – historic yet massive scale" },
+      { "rank": 3, "name": "St. Xavier's College", "location": "Maitighar, Kathmandu", "note": "Jesuit-run premier institution for +2 and bachelor's levels; renowned for academic rigor, discipline, extracurriculars, and high success in entrance exams (especially science and management streams)" },
+      { "rank": 4, "name": "Pokhara University", "location": "Pokhara", "note": "Focused on health sciences, engineering, business, and tourism/hospitality; modern curriculum, practical training, and beautiful natural surroundings boosting student life" },
+      { "rank": 5, "name": "Ace Institute of Management", "location": "New Baneshwor, Kathmandu", "note": "Highly regarded for BBA/BBS programs affiliated with Pokhara University; emphasis on case studies, internships, leadership development, and strong corporate placements" },
+      { "rank": 6, "name": "Islington College", "location": "Kamalpokhari, Kathmandu", "note": "UK-affiliated programs (London Metropolitan University) in IT, computing, business; international standards, project-based learning, and excellent placement record in tech sector" },
+      { "rank": 7, "name": "Deerwalk Institute of Technology", "location": "Sifal, Kathmandu", "note": "Specialized in computer science, software engineering, and data science; strong industry ties (via Deerwalk Inc.), modern labs, and focus on practical coding/AI skills" },
+      { "rank": 8, "name": "The British College", "location": "Thapathali, Kathmandu", "note": "Offers UK degrees (University of the West of England & Leeds Beckett); international faculty, global exposure, modern facilities, and strong emphasis on employability" },
+      { "rank": 9, "name": "Lord Buddha Education Foundation", "location": "Maitidevi, Kathmandu", "note": "Well-established for IT (BIT), business (BBA/BBS), and management programs; affordable fees, experienced faculty, and consistent academic performance" },
+      { "rank": 10, "name": "Softwarica College of IT & E-Commerce", "location": "Dillibazar, Kathmandu", "note": "UK-affiliated (Coventry University) computing & IT degrees; budget-friendly international qualifications, hands-on labs, and growing reputation in software development" }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Top 10 Best Restaurants in Kathmandu",
+    "description": "Popular dining experiences with great food, ambiance & service (2025–2026 favorites)",
+    "items": [
+      { "rank": 1, "name": "Bagaicha", "location": "Jhamsikhel, Lalitpur", "note": "Upscale fusion restaurant blending Nepali, Indian & continental flavors; elegant garden setting, excellent cocktails, live music nights, and romantic ambiance" },
+      { "rank": 2, "name": "Roadhouse Cafe", "location": "Thamel", "note": "Iconic spot since the 90s famous for wood-fired pizzas, steaks, burgers, and lively backpacker vibe; great music, cold beers, and central location" },
+      { "rank": 3, "name": "Thamel House", "location": "Thamel", "note": "Authentic Nepali/Newari thali experience in a traditional house setting; multiple courses including dal bhat, bara, choila – cultural dining at its best" },
+      { "rank": 4, "name": "Krishnarpan @ Dwarika's Hotel", "location": "Battisputali", "note": "Luxury 22-course Newari tasting menu in heritage hotel; seasonal organic ingredients, royal presentation, and deep cultural storytelling – fine dining pinnacle" },
+      { "rank": 5, "name": "La Bella Cafe & Aqua Lounge", "location": "Lazimpat", "note": "Stylish rooftop venue with poolside seating; Mediterranean/continental dishes, great views of city & hills, cocktails, and weekend brunches" },
+      { "rank": 6, "name": "Mo:Mo Hub", "location": "Multiple branches (Thamel, Lazimpat, etc.)", "note": "Modern chain specializing in premium momos (buff, chicken, veg, cheese); juicy fillings, variety of dips, quick service, and consistent quality" },
+      { "rank": 7, "name": "Tashi Delek", "location": "Thamel", "note": "Cozy Tibetan/Nepali eatery offering thukpa, shaptak, butter tea, and momos; warm atmosphere, generous portions, and popular with trekkers" },
+      { "rank": 8, "name": "Western Tandoori & Naan House", "location": "Thamel", "note": "Authentic North Indian tandoori specialist; flavorful kebabs, butter chicken, naans fresh from tandoor, and spicy curries in casual setting" },
+      { "rank": 9, "name": "Rosemary Kitchen", "location": "Jhamsikhel", "note": "Warm, homey international cafe-restaurant; excellent pastas, salads, grilled items, homemade desserts, and peaceful garden seating" },
+      { "rank": 10, "name": "The Old Inn", "location": "Budhanilkantha", "note": "Traditional Newari-style inn with garden; authentic Nepali set meals, barbecues, cultural shows, and relaxing escape from city hustle" }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Top 10 Best Cafes in Kathmandu",
+    "description": "Popular spots for quality coffee, ambiance & relaxed vibes (2025–2026 scene)",
+    "items": [
+      { "rank": 1, "name": "Himalayan Java", "location": "Multiple branches (Thamel, Boudha, Jhamsikhel, etc.)", "note": "Pioneering Nepali coffee chain using local beans; great espresso, cold brews, pastries, and cozy hangout vibe – especially strong Boudha branch" },
+      { "rank": 2, "name": "Coffee Bean & Tea Leaf", "location": "Lazimpat", "note": "International chain with consistent quality lattes, frappes, teas, sandwiches; air-conditioned comfort and reliable Wi-Fi for work/study" },
+      { "rank": 3, "name": "Kar.ma Coffee", "location": "Patan (Lalitpur)", "note": "Specialty third-wave cafe roasting single-origin beans; pour-overs, flat whites, minimalist aesthetic, and serious coffee focus" },
+      { "rank": 4, "name": "Ananda Treehouse Cafe", "location": "Chakrapath", "note": "Unique elevated treehouse setting with greenery; creative coffees, smoothies, light bites, and Instagram-worthy peaceful escape" },
+      { "rank": 5, "name": "Bodhi Books & Bakes", "location": "Boudha", "note": "Charming bookstore-cafe hybrid near stupa; excellent cakes, cookies, specialty coffee, cozy reading nooks, and Tibetan-influenced vibe" },
+      { "rank": 6, "name": "The Brew Lab Specialty Coffee", "location": "Jhamsikhel", "note": "Modern specialty spot for coffee geeks; precise brewing methods, seasonal beans, minimalist design, and great flat whites/cortados" },
+      { "rank": 7, "name": "M3 By chef Michael", "location": "Lalitpur", "note": "Aesthetic cafe with artistic desserts, creative lattes, brunch plates; photogenic interiors, quality ingredients, and relaxed luxury feel" },
+      { "rank": 8, "name": "Crema & Cream", "location": "Thamel", "note": "Popular for Belgian waffles, thick shakes, good espresso; lively central spot with outdoor seating and quick service" },
+      { "rank": 9, "name": "Joy Cafe", "location": "Budhanilkantha", "note": "Serene northern location near temple; garden seating, fresh coffees, healthy eats, and peaceful atmosphere away from crowds" },
+      { "rank": 10, "name": "Midnight Coffee", "location": "Koteshwor", "note": "Late-night haven with strong brews, snacks, Wi-Fi; ideal for students/night owls, 24/7 vibe in eastern Kathmandu" }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Top 10 Best IT Companies in Nepal (2026)",
+    "description": "Leading software development, IT services, AI, and tech firms driving Nepal's digital economy",
+    "items": [
+      { "rank": 1, "name": "CloudFactory", "location": "Kathmandu & Pokhara", "note": "Global leader in human-in-the-loop AI, data annotation, and cloud workforce solutions; large-scale ethical data labeling for ML models with international clients" },
+      { "rank": 2, "name": "Deerwalk Inc.", "location": "Kathmandu", "note": "Health analytics & insurance software powerhouse; strong US market presence, data-driven products, and consistent innovation in healthcare tech" },
+      { "rank": 3, "name": "Fusemachines Nepal", "location": "Kathmandu", "note": "AI and machine learning specialist with education arm (AI Institute); delivers enterprise AI solutions, talent development, and regional leadership in emerging tech" },
+      { "rank": 4, "name": "Leapfrog Technology", "location": "Kathmandu", "note": "Award-winning product engineering, digital transformation, and cloud services; agile development, strong US/Europe clients, and great engineering culture" },
+      { "rank": 5, "name": "Cotiviti Nepal", "location": "Kathmandu", "note": "Healthcare technology & payment integrity solutions; analytics, fraud detection, and large-scale processing for global insurance sector" },
+      { "rank": 6, "name": "YoungInnovations", "location": "Kathmandu", "note": "Open-source & gov-tech expert; builds impactful digital solutions for NGOs, governments, and social enterprises in health, education, and transparency" },
+      { "rank": 7, "name": "Braindigit IT Solution", "location": "Kathmandu", "note": "Enterprise web/mobile development, ERP, e-commerce specialist; long track record delivering complex projects for international brands" },
+      { "rank": 8, "name": "EBPearls Pvt. Ltd.", "location": "Kathmandu", "note": "Australian-Nepali hybrid delivering high-quality mobile/web apps; strong UX/UI, startup-friendly, and cross-border project expertise" },
+      { "rank": 9, "name": "Chaudhary Group - CG Digital", "location": "Kathmandu", "note": "Fast-growing arm of major conglomerate; fintech, digital services, e-commerce platforms, and expanding tech ecosystem integration" },
+      { "rank": 10, "name": "8Bit Technology", "location": "Kathmandu", "note": "Emerging player strong in modern UI/UX design, product development, and full-stack solutions; agile, creative, and gaining rapid client traction" }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Top 10 Best Ways to Reduce Body Fat (Evidence-based 2026)",
+    "description": "Scientifically supported methods that actually work when done consistently – prioritize sustainable habits",
+    "items": [
+      { "rank": 1, "name": "Calorie Deficit (most important)", "location": "-", "note": "Foundation of fat loss: consistently eat 300–500 kcal below your TDEE (maintenance) daily; track accurately via apps for steady 0.5–1 kg/week loss without extreme restriction" },
+      { "rank": 2, "name": "High Protein Diet", "location": "-", "note": "Aim for 1.6–2.2 g protein per kg of body weight (or ~30–35% of calories); preserves lean muscle during deficit, increases satiety, and has highest thermic effect of macronutrients" },
+      { "rank": 3, "name": "Strength Training 3–5×/week", "location": "-", "note": "Progressive resistance training (compound lifts like squats, deadlifts, presses); builds/preserves muscle mass → raises resting metabolism and improves body composition long-term" },
+      { "rank": 4, "name": "Consistent Sleep (7–9 hrs)", "location": "-", "note": "Sleep deprivation spikes ghrelin (hunger) and drops leptin (satiety); poor sleep also impairs insulin sensitivity and recovery – prioritize dark, cool room and routine" },
+      { "rank": 5, "name": "NEAT (Non-exercise activity thermogenesis)", "location": "-", "note": "Increase daily movement outside workouts: aim 8–12k steps/day, stand more, take stairs/walk calls; can burn 300–800+ extra kcal without feeling like 'exercise'" },
+      { "rank": 6, "name": "Moderate Cardio (not excessive)", "location": "-", "note": "150–300 min/week of low-intensity zone 2 (conversational pace) or 75–150 min HIIT; supports deficit without overtraining or excessive hunger/muscle loss" },
+      { "rank": 7, "name": "Manage Stress", "location": "-", "note": "Chronic high cortisol promotes visceral (belly) fat storage and cravings; use meditation, yoga, nature walks, or therapy – stress management equals better adherence" },
+      { "rank": 8, "name": "Increase Fiber & Volume Eating", "location": "-", "note": "High-volume low-calorie foods (vegetables, fruits, legumes, oats, popcorn); 25–40g fiber/day improves fullness, gut health, and blood sugar stability" },
+      { "rank": 9, "name": "Limit Ultra-processed Foods", "location": "-", "note": "Engineered hyper-palatable items (chips, sodas, fast food) drive passive overeating; focus on whole/minimally processed foods for natural appetite regulation" },
+      { "rank": 10, "name": "Consistency > Perfection", "location": "-", "note": "80–90% adherence over months/years trumps short-term perfection; sustainable habits, flexible dieting, and tracking progress beat crash diets that fail long-term" }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Top 10 Best Hospitals in Nepal (2026)",
+    "description": "Most trusted multispecialty and specialized hospitals for quality care, equipment & outcomes",
+    "items": [
+      { "rank": 1, "name": "Grande International Hospital", "location": "Kathmandu", "note": "Top private multispecialty with excellent cardiology, neurosurgery, orthopedics, and emergency services; modern facilities, international standards, and strong critical care" },
+      { "rank": 2, "name": "Norvic International Hospital", "location": "Thapathali, Kathmandu", "note": "Renowned for world-class cardiac care (bypass, angioplasty), international patient services, and high-end diagnostics" },
+      { "rank": 3, "name": "B & B Hospital", "location": "Gwarko, Lalitpur", "note": "Leading center for orthopedics, trauma, joint replacement, and sports medicine; experienced surgeons and modern rehab facilities" },
+      { "rank": 4, "name": "Teaching Hospital (TUTH - Tribhuvan University)", "location": "Maharajgunj, Kathmandu", "note": "Premier government teaching hospital; wide range of departments, super-specialties, affordable care, and high patient volume for complex cases" },
+      { "rank": 5, "name": "Nepal Cancer Hospital & Research Center", "location": "Harisiddhi, Lalitpur", "note": "Most advanced dedicated cancer facility; radiation, chemotherapy, surgical oncology, and research – comprehensive cancer management" },
+      { "rank": 6, "name": "CIWEC Hospital", "location": "Lazimpat, Kathmandu", "note": "Trusted by expatriates/foreigners; excellent emergency, travel medicine, general care, and international protocols" },
+      { "rank": 7, "name": "KIST Medical College & Teaching Hospital", "location": "Imadol, Lalitpur", "note": "Solid multispecialty services at reasonable cost; good emergency, surgery, medicine, and teaching standards" },
+      { "rank": 8, "name": "Shahid Gangalal National Heart Centre", "location": "Bansbari, Kathmandu", "note": "National leader in cardiology & cardiothoracic surgery; specialized heart procedures, cath lab, and high success rates" },
+      { "rank": 9, "name": "Bir Hospital", "location": "Kathmandu", "note": "Oldest and largest government hospital (expanded to ~960 beds); handles high-volume emergencies, trauma, and general/specialized care" },
+      { "rank": 10, "name": "Patan Hospital", "location": "Lagankhel, Lalitpur", "note": "Reputable mission/teaching hospital (expanding to 1,200 beds); strong community and emergency care" }
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Top 10 Best Trekking Routes in Nepal (2026)",
+    "description": "Most popular and rewarding treks for different fitness levels & seasons",
+    "items": [
+      { "rank": 1, "name": "Everest Base Camp Trek", "location": "Solukhumbu", "note": "Classic 12–16 day route to 5,364m base camp; Sherpa villages, monasteries, Khumbu glacier views, and Everest panorama – peak season Oct–Nov & Mar–May" },
+      { "rank": 2, "name": "Annapurna Circuit Trek", "location": "Manang & Mustang", "note": "Diverse 10–21 day circuit crossing Thorong La Pass (5,416m); desert-like Mustang, subtropical valleys, hot springs, and 360° Annapurna views" },
+      { "rank": 3, "name": "Ghorepani Poon Hill Trek", "location": "Annapurna Region", "note": "Easy 4–5 day short trek; famous Poon Hill sunrise over Dhaulagiri & Annapurna, rhododendron forests, Gurung villages – ideal for beginners/families" },
+      { "rank": 4, "name": "Langtang Valley Trek", "location": "Langtang", "note": "Moderate 7–10 day route near Kathmandu; alpine meadows, glaciers, Tamang culture, Kyanjin Ri views – less crowded & earthquake-rebuilt" },
+      { "rank": 5, "name": "Upper Mustang Trek", "location": "Mustang", "note": "Restricted-area cultural trek (9–13 days); ancient Lo Manthang, cave monasteries, barren Tibetan landscapes – feels like another world" },
+      { "rank": 6, "name": "Manaslu Circuit Trek", "location": "Manaslu Region", "note": "Remote & wild 14–18 day circuit; dramatic scenery, Larkya La Pass, Gurung villages – permit required, less touristy alternative to Annapurna" },
+      { "rank": 7, "name": "Mardi Himal Trek", "location": "Annapurna", "note": "Scenic 4–6 day 'new' trek; high ridges, Annapurna & Machhapuchhre close-ups, Gurung villages – less crowded & stunning photography" },
+      { "rank": 8, "name": "Everest View Trek (Short)", "location": "Khumbu", "note": "Luxury 5–8 day option with helicopters/lodges; Tengboche, Ama Dablam views, Namche – perfect for limited time or moderate fitness" },
+      { "rank": 9, "name": "Gokyo Lakes & Gokyo Ri Trek", "location": "Khumbu", "note": "Stunning 10–14 day alternative to EBC; turquoise glacial lakes, Gokyo Ri (5,360m) panoramic views including Everest – fewer crowds" },
+      { "rank": 10, "name": "Helambu Circuit Trek", "location": "Near Kathmandu", "note": "Easy 5–7 day cultural loop; Sherpa/Tamang villages, monasteries, forests – great weekend getaway with public transport access" }
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Top 10 Most Popular Street Foods in Kathmandu",
+    "description": "Favourite local street foods loved by locals and tourists – cheap, tasty & authentic",
+    "items": [
+      { "rank": 1, "name": "Momo", "location": "Everywhere (Thamel, Asan, etc.)", "note": "Steamed/fried/jhol (soup) dumplings with buffalo, chicken, veg, or cheese; spicy tomato achar – undisputed street king, try at busy carts for freshness" },
+      { "rank": 2, "name": "Chatpate", "location": "Thamel, Asan, Basantapur", "note": "Spicy-tangy puffed rice snack mixed with chickpeas, onions, chili, lemon, cumin – addictive burst of flavors, perfect quick bite" },
+      { "rank": 3, "name": "Sel Roti", "location": "Festivals & sweet shops across city", "note": "Crispy, ring-shaped rice doughnut fried golden; slightly sweet, best during Dashain/Tihar – often paired with yogurt or curry" },
+      { "rank": 4, "name": "Aloo Tama (Bamboo Shoot Curry)", "location": "Newari bhattis & street stalls", "note": "Tangy-spicy potato & fermented bamboo shoot curry; signature Newari flavor, often with beaten rice – hearty & sour kick" },
+      { "rank": 5, "name": "Bara", "location": "Newari areas (Patan, Bhaktapur, Kathmandu)", "note": "Savory lentil pancakes cooked like uttapam; topped with egg, minced meat, or plain – soft inside, crispy edges, street breakfast staple" },
+      { "rank": 6, "name": "Choila", "location": "Newari restaurants & taverns", "note": "Spicy grilled/buffalo meat marinated in mustard oil, chili, spices; smoky & fiery – pair with beaten rice & local liquor" },
+      { "rank": 7, "name": "Yomari", "location": "During Yomari Punhi festival & specialty shops", "note": "Steamed rice-flour dumplings filled with molasses/chaku; sweet, chewy Newari delicacy – seasonal treat in winter" },
+      { "rank": 8, "name": "Sukuti (Dried Meat)", "location": "Local taverns & bhattis", "note": "Spicy chili-tossed dried buffalo/goat meat; chewy, flavorful bar snack – often with beaten rice & beer" },
+      { "rank": 9, "name": "Gundruk Achar", "location": "Every household & street eateries", "note": "Fermented leafy greens pickle; sour, tangy, probiotic-rich – classic side with dal bhat or as standalone snack" },
+      { "rank": 10, "name": "Samosa/Chat", "location": "Thamel & street vendors", "note": "Crispy samosas with spicy chutney or chaat (potato, chickpeas, yogurt, sev); Indian-Nepali fusion street favorite – cheap & filling" }
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Top 10 Must-Visit Tourist Attractions in Nepal (2026)",
+    "description": "Iconic sites blending culture, history, and nature – top picks from recent traveler guides and rankings",
+    "items": [
+      { "rank": 1, "name": "Kathmandu Durbar Square", "location": "Kathmandu", "note": "UNESCO World Heritage site with ancient palaces, temples, and Kumari Ghar (living goddess); rich Newari architecture and vibrant history" },
+      { "rank": 2, "name": "Boudhanath Stupa", "location": "Kathmandu", "note": "One of the largest stupas in the world; major Tibetan Buddhist center with prayer wheels, monasteries, and spiritual energy" },
+      { "rank": 3, "name": "Phewa Lake & Tal Barahi Temple", "location": "Pokhara", "note": "Serene lake reflecting Annapurna peaks; boat rides, temple island, and peaceful vibes – adventure hub gateway" },
+      { "rank": 4, "name": "Patan Durbar Square", "location": "Lalitpur", "note": "Artistic Newari heritage site with Krishna Mandir, Golden Temple, and intricate carvings – cultural gem post-earthquake restoration" },
+      { "rank": 5, "name": "Swayambhunath Stupa (Monkey Temple)", "location": "Kathmandu", "note": "Ancient hilltop stupa with panoramic valley views; sacred monkeys, prayer flags, and Buddhist/Hindu harmony" },
+      { "rank": 6, "name": "Bhaktapur Durbar Square", "location": "Bhaktapur", "note": "Medieval city with Nyatapola Temple (five-tiered pagoda), pottery square, and preserved traditional architecture" },
+      { "rank": 7, "name": "Chitwan National Park", "location": "Chitwan", "note": "Jungle safaris for rhinos, tigers, elephants; canoeing, birdwatching, and Tharu culture – top wildlife spot" },
+      { "rank": 8, "name": "Pashupatinath Temple", "location": "Kathmandu", "note": "Holiest Hindu shrine on Bagmati River; cremation ghats, sadhus, and ancient lingam – major pilgrimage site" },
+      { "rank": 9, "name": "Sarangkot Sunrise Viewpoint", "location": "Near Pokhara", "note": "Famous for Himalayan sunrise over Annapurna/Dhaulagiri; paragliding launch and short hikes" },
+      { "rank": 10, "name": "Garden of Dreams", "location": "Kathmandu", "note": "European-style neo-classical garden oasis in the city; pavilions, fountains, and relaxing escape from urban hustle" }
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Top 10 Universities in Nepal (2026 Perspective)",
+    "description": "Leading higher education institutions based on recent rankings, research output, and reputation",
+    "items": [
+      { "rank": 1, "name": "Tribhuvan University", "location": "Kirtipur", "note": "Largest and oldest public university; vast affiliated network, broad programs, and central role in Nepali academia" },
+      { "rank": 2, "name": "Kathmandu University", "location": "Dhulikhel", "note": "Top private autonomous university; excels in engineering, medicine, management, and research with global ties" },
+      { "rank": 3, "name": "Pokhara University", "location": "Pokhara", "note": "Strong in health sciences, engineering, business, and tourism; practical focus and scenic campus" },
+      { "rank": 4, "name": "Purbanchal University", "location": "Biratnagar", "note": "Growing public university with diverse programs; emphasis on innovation and regional development" },
+      { "rank": 5, "name": "Agricultural and Forestry University", "location": "Chitwan", "note": "Specialized in agriculture, forestry, and related fields; key for research and rural development" },
+      { "rank": 6, "name": "Lumbini Buddhist University", "location": "Lumbini", "note": "Focused on Buddhist studies, philosophy, and peace education; unique cultural and international appeal" },
+      { "rank": 7, "name": "Nepal Open University", "location": "Manbhawan, Lalitpur", "note": "Distance/open learning leader; accessible higher education across Nepal" },
+      { "rank": 8, "name": "Mid-Western University", "location": "Surkhet", "note": "Regional powerhouse expanding programs in sciences, humanities, and management" },
+      { "rank": 9, "name": "Far Western University", "location": "Mahendranagar", "note": "Serving far-west region with growing faculties and community focus" },
+      { "rank": 10, "name": "Madhesh Agricultural University", "location": "Rajarajeshworipur, Dhanusha", "note": "Emerging specialized institution for agriculture in the Terai region" }
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Top 10 Private Hospitals in Nepal (2026)",
+    "description": "Leading private healthcare facilities known for advanced care and technology",
+    "items": [
+      { "rank": 1, "name": "Nepal Mediciti", "location": "Nakkhu, Lalitpur", "note": "Largest private super-specialty hospital (750+ beds); excels in cardiology, oncology, transplants, and modular OTs/ICUs" },
+      { "rank": 2, "name": "Grande International Hospital", "location": "Kathmandu", "note": "High-end multispecialty with strong cardiology, neurosurgery, and international standards" },
+      { "rank": 3, "name": "Norvic International Hospital", "location": "Thapathali, Kathmandu", "note": "Premier cardiac center with advanced procedures and expat-friendly services" },
+      { "rank": 4, "name": "B & B Hospital", "location": "Gwarko, Lalitpur", "note": "Orthopedics and trauma specialist; joint replacements and rehab excellence" },
+      { "rank": 5, "name": "CIWEC Hospital", "location": "Lazimpat, Kathmandu", "note": "Trusted for travel/emergency medicine; high standards for foreigners and locals" },
+      { "rank": 6, "name": "KIST Medical College & Teaching Hospital", "location": "Imadol, Lalitpur", "note": "Affordable multispecialty with good emergency and surgical care" },
+      { "rank": 7, "name": "Teaching Hospital (TUTH)", "location": "Maharajgunj, Kathmandu", "note": "Premier public-private hybrid; super-specialties and high-volume complex cases" },
+      { "rank": 8, "name": "Shahid Gangalal National Heart Centre", "location": "Bansbari, Kathmandu", "note": "Dedicated heart hospital; top for cath lab and cardiothoracic surgery" },
+      { "rank": 9, "name": "Nepal Cancer Hospital", "location": "Harisiddhi, Lalitpur", "note": "Advanced oncology with radiation, chemo, and research focus" },
+      { "rank": 10, "name": "Patan Hospital", "location": "Lagankhel, Lalitpur", "note": "Mission/teaching hospital expanding; strong community and emergency care" }
+    ]
+  },
+  {
+    "id": 13,
+    "title": "Top 10 Emerging IT Companies in Nepal (2026)",
+    "description": "Fast-growing tech firms in software, AI, fintech, and outsourcing (updated from recent lists)",
+    "items": [
+      { "rank": 1, "name": "Verisk Nepal", "location": "Kathmandu", "note": "Major player with 300+ professionals; strong in data analytics and insurance tech" },
+      { "rank": 2, "name": "F1Soft International", "location": "Kathmandu", "note": "Fintech leader; digital banking and payment solutions with wide adoption" },
+      { "rank": 3, "name": "LogPoint Nepal", "location": "Kathmandu", "note": "Cybersecurity and SIEM specialist; global enterprise solutions" },
+      { "rank": 4, "name": "Javra Software", "location": "Kathmandu", "note": "Custom software and app development; strong international projects" },
+      { "rank": 5, "name": "LIS Nepal", "location": "Kathmandu", "note": "End-to-end IT outsourcing; software design to implementation for global clients" },
+      { "rank": 6, "name": "Futurex Tech", "location": "Kathmandu", "note": "AI and tech solutions provider; innovative and award-winning" },
+      { "rank": 7, "name": "BrainDigit IT Solution", "location": "Kathmandu", "note": "Enterprise development and ERP; long-standing reputation" },
+      { "rank": 8, "name": "EBPearls", "location": "Kathmandu", "note": "Mobile/web apps with UX focus; cross-border expertise" },
+      { "rank": 9, "name": "YoungInnovations", "location": "Kathmandu", "note": "Gov-tech and open-source; impactful social digital projects" },
+      { "rank": 10, "name": "Softbenz Infosys", "location": "Kathmandu", "note": "Custom software and mobile development; growing in e-commerce" }
+    ]
+  },
+  {
+    "id": 14,
+    "title": "Top 10 Alternative Trekking Routes in Nepal (2026)",
+    "description": "Less-crowded or emerging treks offering unique experiences beyond the classics",
+    "items": [
+      { "rank": 1, "name": "Annapurna Base Camp Trek", "location": "Annapurna Region", "note": "10–12 days to sanctuary; rhododendron forests, Gurung villages, and close Annapurna views" },
+      { "rank": 2, "name": "Kanchenjunga Base Camp Trek", "location": "Taplejung", "note": "22-day remote adventure; third-highest peak views, diverse landscapes, and wildlife" },
+      { "rank": 3, "name": "Makalu Base Camp Trek", "location": "Makalu Region", "note": "Remote eastern trek; subtropical to alpine, views of Makalu (8,485m), less commercialized" },
+      { "rank": 4, "name": "Tsum Valley Trek", "location": "Manaslu Region", "note": "Cultural hidden valley; ancient monasteries, Tibetan influence, and off-beaten-path serenity" },
+      { "rank": 5, "name": "Langtang Gosaikunda Trek", "location": "Langtang", "note": "Extended holy lakes route; alpine scenery, Tamang culture, and sacred pilgrimage sites" },
+      { "rank": 6, "name": "Three Passes Trek (Everest)", "location": "Khumbu", "note": "Challenging high passes variant; Renjo La, Cho La, Kongma La with Everest views" },
+      { "rank": 7, "name": "Rara Lake Trek", "location": "Mugu", "note": "Remote northwestern gem; pristine lake, forests, and birdwatching in national park" },
+      { "rank": 8, "name": "Upper Dolpo Trek", "location": "Dolpa", "note": "Restricted ancient kingdom; arid landscapes, monasteries, and Shey Phoksundo Lake" },
+      { "rank": 9, "name": "Tamang Heritage Trail", "location": "Langtang", "note": "Easy cultural loop; Tamang villages, hot springs, and monastery visits" },
+      { "rank": 10, "name": "Ruby Valley Trek", "location": "Ganesh Himal", "note": "Underrated moderate trek; Gurung/Tamang culture, hot springs, and Ganesh Himal views" }
+    ]
+  },
+  {
+    "id": 15,
+    "title": "Top 10 Luxury Hotels in Kathmandu (2026)",
+    "description": "Premier high-end stays blending heritage, modern luxury, service, and prime locations (based on 2025–2026 traveler rankings and reviews)",
+    "items": [
+      { "rank": 1, "name": "The Dwarika's Hotel", "location": "Battisputali, Kathmandu", "note": "Iconic heritage luxury icon; Newari architecture museum-like, Krishnarpan restaurant (22-course tasting), spa with Ayurvedic rituals, serene courtyards, and exceptional cultural immersion" },
+      { "rank": 2, "name": "Hotel Yak & Yeti", "location": "Durbar Marg, Kathmandu", "note": "Classic 5-star with royal heritage feel; large rooms, multiple restaurants, casino, pool, central location near Thamel and Durbar Marg shopping" },
+      { "rank": 3, "name": "Kathmandu Marriott Hotel", "location": "Manakamana Marg, Naxal", "note": "Modern international chain luxury; spacious rooms, rooftop pool/bar with views, excellent dining, fitness center, and reliable service" },
+      { "rank": 4, "name": "The Soaltee Kathmandu, Autograph Collection", "location": "Tahachal, Kathmandu", "note": "Historic luxury with modern upgrades; large grounds, outdoor pool, multiple cuisines, spa, and proximity to city center" },
+      { "rank": 5, "name": "Baber Mahal Vilas - The Heritage Hotel", "location": "Babarmahal Revisited, Kathmandu", "note": "Boutique heritage in restored Rana palace; elegant suites, fine dining, art-filled courtyards, and intimate luxury experience" },
+      { "rank": 6, "name": "Hyatt Regency Kathmandu", "location": "Taragaon, Boudha", "note": "Spacious resort-style near Boudhanath Stupa; large pool, gardens, multiple restaurants, spa, and easy access to spiritual sites" },
+      { "rank": 7, "name": "Gokarna Forest Resort", "location": "Gokarna", "note": "Secluded luxury in forested hills; golf course, spa, pools, nature trails, and peaceful escape just outside city chaos" },
+      { "rank": 8, "name": "Dusit Princess Kathmandu", "location": "Kusunti, Lalitpur", "note": "Thai-inspired elegance; comfortable rooms, rooftop dining with views, pool, and strong service in quieter southern area" },
+      { "rank": 9, "name": "Hilton Kathmandu", "location": "Naxal", "note": "Contemporary luxury chain; modern rooms, executive lounge, fitness/spa, central location, and reliable international standards" },
+      { "rank": 10, "name": "Shangri-La Hotel Kathmandu", "location": "Lazimpat", "note": "Classic upscale with garden setting; pool, Chinese/Nepali restaurants, spa, and convenient diplomatic quarter location" }
+    ]
+  }
+]
